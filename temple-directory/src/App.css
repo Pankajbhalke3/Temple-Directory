@@ -1,0 +1,43 @@
+/* Home Page Background */
+.home-bg {
+  min-height: 100vh;
+  background: linear-gradient(
+    to bottom,
+    #fff7e6,
+    #fdebd0,
+    #f9e79f,
+    #fcf3cf
+  );
+  padding-bottom: 50px;
+}
+
+/* Optional soft overlay effect */
+.home-overlay {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+/* Section spacing */
+.section-container {
+  margin-top: 40px;
+}
+.carousel-item {
+  transition: transform 1s ease-in-out;
+}
+
+#devoteeQuotesCarousel .card {
+  border-radius: 15px;
+  background: linear-gradient(to right, #fff3cd, #ffe8cc);
+}
+.section-title h3 {
+  letter-spacing: 1px;
+}
+
+.section-divider {
+  width: 120px;
+  height: 4px;
+  background: linear-gradient(to right, #ff9800, #ff5722);
+  margin: 10px auto;
+  border-radius: 5px;
+}
